@@ -1,7 +1,7 @@
 import { h, render } from 'https://esm.sh/preact';
 import htm from 'https://esm.sh/htm';
 import { useState, useEffect, useRef, useMemo } from 'https://esm.sh/preact/hooks';
-import ApexCharts from 'https://cdn.jsdelivr.net/npm/apexcharts/dist/apexcharts.esm.js';
+import ApexCharts from 'https://esm.sh/apexcharts';
 
 // Initialize htm with Preact
 const html = htm.bind(h);
